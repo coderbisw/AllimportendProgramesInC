@@ -23,7 +23,7 @@ for(int i = 1;i<=n;i++){
 
 }
 
-void devision(float x,float n){
+void devision(int x,int n){
 for(int i = 1;i<=n;i++){
     printf("Div :%d / %d = %d\n",x,i,x/i);
 }
