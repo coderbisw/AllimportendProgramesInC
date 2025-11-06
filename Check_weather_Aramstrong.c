@@ -11,9 +11,9 @@
 
 int order(int a) {
     int len = 0;
-    while (a != 0) {
-        len++;
-        a = a / 10;
+    while (a != 0) {//153//15//5
+        len++;//1//2//3
+        a = a / 10;//15.3//5//0.
     }
     return len;
 }
